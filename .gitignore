@@ -1,0 +1,43 @@
+# Node
+node_modules/
+
+# Next
+.next/
+out/
+
+# Env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Build
+dist/
+
+# Secrets
+.secret
+
+# Local state
+.secondme/
+
+# Typescript
+*.tsbuildinfo
+
+# Runtime
+pids/
+*.pid
+*.seed
+
+# Temporary
+tmp/
